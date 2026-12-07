@@ -1,4 +1,17 @@
-# ESP32 Local Flash
+<h1 align="center">ESP32 Local Flash</h1>
+
+<p align="center">
+  <em>A self-contained offline ESP32 flasher that runs from a USB stick, with no install, no admin rights and no internet.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/runtime-powershell-5391fe?style=flat-square&labelColor=0a0a0a&logo=powershell&logoColor=white">
+  <img src="https://img.shields.io/badge/chip-esp32-e7352c?style=flat-square&labelColor=0a0a0a">
+  <img src="https://img.shields.io/badge/mode-offline-8a8a8a?style=flat-square&labelColor=0a0a0a">
+  <img src="https://img.shields.io/badge/install-none%20needed-3fb950?style=flat-square&labelColor=0a0a0a">
+</p>
+
+---
 
 A self-contained, **offline** flashing environment for ESP32 boards (including ESP32
 OLED boards such as Heltec WiFi Kit 32, TTGO/LilyGO T-Display, and a plain ESP32 with
