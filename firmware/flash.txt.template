@@ -1,0 +1,16 @@
+# TEMPLATE - copy this into your own firmware sub-folder, rename it to flash.txt,
+# and uncomment the lines you need. Only needed when auto-detection is not enough
+# (custom partition layouts, SPIFFS/LittleFS images, unusual offsets).
+#
+# chip       = esp32        # optional, otherwise auto-detected from the board
+# baud       = 460800       # optional
+# flash_mode = dio          # optional
+# flash_freq = 40m          # optional
+# flash_size = detect       # optional
+#
+# offset   file
+# 0x1000   bootloader.bin
+# 0x8000   partitions.bin
+# 0xe000   boot_app0.bin
+# 0x10000  my-sketch.bin
+# 0x290000 spiffs.bin

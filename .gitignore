@@ -1,0 +1,19 @@
+# The offline toolchain cache — 9 GB, installed by build.ps1, never committed
+build-env/
+data/
+downloads/
+projects/
+server/
+.venv/
+
+# Flash dumps from real boards (personal device images)
+backups/*.bin
+
+# Runtime output
+logs/
+*.log
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
